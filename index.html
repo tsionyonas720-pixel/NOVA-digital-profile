@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080808">
+<title>NOVA | Your Business. One Tap Away.</title>
+<style>
+:root{--gold:#d8ad58;--gold2:#f4d58d;--bg:#080808;--panel:#121212;--muted:#c7c0b2}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% -10%,#342511 0,#101010 34%,#070707 72%);color:#f7f4ed;font-family:Arial,Helvetica,sans-serif;min-height:100vh;padding:28px 16px}
+.wrap{width:min(100%,480px);margin:0 auto}
+.profile{border:1px solid rgba(216,173,88,.5);border-radius:26px;padding:30px 22px 24px;background:linear-gradient(160deg,rgba(25,22,17,.98),rgba(8,8,8,.98));box-shadow:0 18px 55px #000b, inset 0 0 30px #d8ad5809;text-align:center;overflow:hidden;position:relative}
+.profile:before,.profile:after{content:"";position:absolute;width:190px;height:190px;border:1px solid #d8ad5833;border-radius:50%;pointer-events:none}
+.profile:before{top:-125px;left:-115px}.profile:after{right:-130px;bottom:-135px}
+.logo{width:116px;height:116px;margin:0 auto 12px;display:block}
+.brand{font-size:clamp(38px,11vw,54px);letter-spacing:.22em;font-weight:700;color:var(--gold2);margin:0 0 8px;padding-left:.22em}
+.tagline{font-size:14px;letter-spacing:.08em;color:var(--gold);margin:0 0 24px}
+.intro{color:#e8e4dc;line-height:1.65;font-size:15px;margin:0 auto 24px;max-width:360px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 26px}
+.service{border:1px solid #8d6b32;border-radius:13px;padding:13px 5px;color:var(--gold2);font-size:12px;line-height:1.35}
+.service b{display:block;font-size:21px;margin-bottom:7px;font-weight:400}
+.section{font-size:11px;letter-spacing:.24em;color:var(--gold);margin:0 0 12px}
+.links{display:grid;gap:10px}
+.link{display:flex;align-items:center;justify-content:center;gap:12px;text-decoration:none;color:#f8f5ee;border:1px solid #b58b43;background:linear-gradient(110deg,#17130d,#0c0c0c);border-radius:14px;padding:15px 12px;font-weight:600;transition:.2s}
+.link:hover{background:#211a0e;border-color:var(--gold2);transform:translateY(-1px)}
+.link span{font-size:18px}
+.phone{color:var(--muted);font-size:13px;margin-top:18px}
+.footer{color:#8f887b;font-size:11px;letter-spacing:.2em;margin-top:25px}
+a:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+</style>
+</head>
+<body>
+<main class="wrap">
+<section class="profile" aria-label="NOVA digital business profile">
+<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="NOVA logo">
+ <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0b9"/><stop offset=".45" stop-color="#d8ad58"/><stop offset="1" stop-color="#8f6426"/></linearGradient></defs>
+ <circle cx="60" cy="60" r="51" fill="none" stroke="url(#g)" stroke-width="1.8"/>
+ <path d="M24 78 43 35h9l17 39V35h10v50H68L43 48v37H24z" fill="url(#g)"/>
+ <path d="M15 68c17 14 72 14 91-23" fill="none" stroke="url(#g)" stroke-width="4" stroke-linecap="round"/>
+ <path d="m100 39 3-9 3 9 9 3-9 3-3 9-3-9-9-3z" fill="#f4d58d"/>
+</svg>
+<h1 class="brand">NOVA</h1>
+<p class="tagline">Your Business. One Tap Away.</p>
+<p class="intro">NOVA provides smart NFC digital business cards and personalized digital profiles for individuals and businesses.</p>
+<div class="services">
+ <div class="service"><b>⌁</b>NFC Cards</div>
+ <div class="service"><b>▦</b>QR Codes</div>
+ <div class="service"><b>◉</b>Digital Profiles</div>
+</div>
+<p class="section">GET CONNECTED</p>
+<nav class="links" aria-label="Contact NOVA">
+ <a class="link" href="https://wa.me/251986142501" target="_blank" rel="noopener"><span>◉</span> WhatsApp</a>
+ <a class="link" href="https://t.me/+251986142501" target="_blank" rel="noopener"><span>➤</span> Telegram</a>
+ <a class="link" href="tel:+251986142501"><span>☎</span> Direct Call</a>
+ <a class="link" href="nova-contact.vcf" download><span>＋</span> Save Contact</a>
+</nav>
+<p class="phone">+251 986 142 501</p>
+<p class="footer">CONNECT · SHARE · GROW</p>
+</section>
+</main>
+</body>
+</html>
